@@ -1,0 +1,66 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 80179,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "3c8ffec8eed7db43be5764c1d461f4acc452ec4271888597db0ff58475b78b5c",
+      "sha256": "3c8ffec8eed7db43be5764c1d461f4acc452ec4271888597db0ff58475b78b5c"
+    },
+    "source": {
+      "bytes": 12860,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "e869fe9995fd346857c89ddd19372e6854b0f24577b001ce860c5b25f826503c",
+      "sha256": "e869fe9995fd346857c89ddd19372e6854b0f24577b001ce860c5b25f826503c"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We extend the pure-state volume-monogamy theorem of Cheng, Milne, Hall and Wiseman (2016) to mixed states by proving their four-qubit correlation conjecture (arXiv:1606.02390v2, Sec. III C, Eq. (36)) for arbitrary density matrices. The twenty-seven two-body Pauli observables incident on one qubit split into three anticommuting families. Correlation complementarity bounds the squared expectations in each family by one. Local filtering and the arithmetic–geometric mean inequality then give the conjectured steering-volume bound. The same argument strengthens their many-receiver bounds and gives a sharp lower bound on complementary three-body correlations in pure states.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 2,
+    "doi": null,
+    "lean_source": {
+      "revision": "5a155fd74fe22ae43db3ccfb267df468c8c45377",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/5a155fd74fe22ae43db3ccfb267df468c8c45377/D5/S3/QuantumStates/FourQubitCorrelationMonogamy.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 80179,
+      "sha256": "3c8ffec8eed7db43be5764c1d461f4acc452ec4271888597db0ff58475b78b5c",
+      "url": "/api/v1/collected-papers/cheng-milne-hall-wiseman-2016-four-qubit-correlation-monogamy/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-11-22T21:16:10.705587248Z",
+    "record": "cheng-milne-hall-wiseman-2016-four-qubit-correlation-monogamy",
+    "repository_name": "cheng-milne-hall-wiseman-2016-four-qubit-correlation-monogamy",
+    "source": {
+      "bytes": 12860,
+      "sha256": "e869fe9995fd346857c89ddd19372e6854b0f24577b001ce860c5b25f826503c",
+      "url": "/api/v1/collected-papers/cheng-milne-hall-wiseman-2016-four-qubit-correlation-monogamy/files/source?version=2"
+    },
+    "title": "Mixed-state extensions and a proof of the Cheng–Milne–Hall–Wiseman (2016) conjecture in Sec. III C, Eq. (36)",
+    "versions": [
+      {
+        "previous_version": null,
+        "published_on": "2026-11-22T21:16:10.705587248Z",
+        "revision": "2",
+        "version": 2
+      }
+    ],
+    "work": "cheng-milne-hall-wiseman-2016-four-qubit-correlation-monogamy"
+  }
+}

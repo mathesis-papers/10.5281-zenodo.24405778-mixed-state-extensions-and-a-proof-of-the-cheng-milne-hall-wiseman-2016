@@ -1,0 +1,146 @@
+{
+  "anticommutation_basis_checks": 1728,
+  "anticommuting_unordered_pairs": 108,
+  "arithmetic": "integer permutations and fourth-root phases; rational expectations",
+  "basis_vectors_per_identity": 16,
+  "complementary_controls": {
+    "all_plus_product": {
+      "A_bloch_squared": "1",
+      "BCD_three_body_squared": "1",
+      "star_squared_sum": "3"
+    },
+    "bell_AB": {
+      "A_bloch_squared": "49/625",
+      "BCD_three_body_squared": "49/625",
+      "star_squared_sum": "3"
+    },
+    "generalized_ghz": {
+      "A_bloch_squared": "49/625",
+      "BCD_three_body_squared": "49/625",
+      "star_squared_sum": "3"
+    },
+    "product": {
+      "A_bloch_squared": "1",
+      "BCD_three_body_squared": "1",
+      "star_squared_sum": "3"
+    },
+    "w_4": {
+      "A_bloch_squared": "1/4",
+      "BCD_three_body_squared": "7/4",
+      "star_squared_sum": "3/2"
+    }
+  },
+  "coverage": "Finite Pauli identities, equality examples, and subset-count controls. The inequalities for arbitrary density matrices and the ellipsoid consequences follow from the written proofs in note.tex.",
+  "distinct_observables": 27,
+  "group_sizes": [
+    9,
+    9,
+    9
+  ],
+  "hermiticity_basis_checks": 432,
+  "involution_basis_checks": 432,
+  "maximally_mixed_squared_sum": "0",
+  "partition": [
+    [
+      "XXII",
+      "XYII",
+      "XZII",
+      "YIXI",
+      "YIYI",
+      "YIZI",
+      "ZIIX",
+      "ZIIY",
+      "ZIIZ"
+    ],
+    [
+      "YXII",
+      "YYII",
+      "YZII",
+      "ZIXI",
+      "ZIYI",
+      "ZIZI",
+      "XIIX",
+      "XIIY",
+      "XIIZ"
+    ],
+    [
+      "ZXII",
+      "ZYII",
+      "ZZII",
+      "XIXI",
+      "XIYI",
+      "XIZI",
+      "YIIX",
+      "YIIY",
+      "YIIZ"
+    ]
+  ],
+  "triple_count_controls": {
+    "10": {
+      "multiplicity": 36,
+      "triples": 120
+    },
+    "11": {
+      "multiplicity": 45,
+      "triples": 165
+    },
+    "12": {
+      "multiplicity": 55,
+      "triples": 220
+    },
+    "3": {
+      "multiplicity": 1,
+      "triples": 1
+    },
+    "4": {
+      "multiplicity": 3,
+      "triples": 4
+    },
+    "5": {
+      "multiplicity": 6,
+      "triples": 10
+    },
+    "6": {
+      "multiplicity": 10,
+      "triples": 20
+    },
+    "7": {
+      "multiplicity": 15,
+      "triples": 35
+    },
+    "8": {
+      "multiplicity": 21,
+      "triples": 56
+    },
+    "9": {
+      "multiplicity": 28,
+      "triples": 84
+    }
+  },
+  "witnesses": {
+    "bell_AB_product_CD": {
+      "correlation_determinants": [
+        "-1",
+        "0",
+        "0"
+      ],
+      "squared_correlation_sum": "3"
+    },
+    "ghz_4": {
+      "correlation_determinants": [
+        "0",
+        "0",
+        "0"
+      ],
+      "squared_correlation_sum": "3"
+    },
+    "product_0000": {
+      "correlation_determinants": [
+        "0",
+        "0",
+        "0"
+      ],
+      "squared_correlation_sum": "3"
+    }
+  }
+}
