@@ -1,0 +1,75 @@
+{
+  "book": "cheng-milne-hall-wiseman-2016-four-qubit-correlation-monogamy",
+  "pending_claims": [],
+  "results": {
+    "complementarity": {
+      "claim": "collected:cheng-milne-hall-wiseman-2016-four-qubit-correlation-monogamy:2:s2",
+      "compared_public_gid": null,
+      "comparison_commit": "8a24ea4e79de962725aab9d9b49cc605fcc211d8",
+      "comparison_verdict": "none",
+      "gids": []
+    },
+    "complementary-correlation": {
+      "claim": "collected:cheng-milne-hall-wiseman-2016-four-qubit-correlation-monogamy:2:s4",
+      "compared_public_gid": "D5/S3/QuantumStates/FourQubitCorrelationMonogamy.result",
+      "comparison_commit": "8a24ea4e79de962725aab9d9b49cc605fcc211d8",
+      "comparison_verdict": "variant",
+      "formalization_request": {
+        "label": "Termwise complementary three-body Pauli bound",
+        "url": "https://github.com/the-omega-institute/trureturing-requests/issues/577"
+      },
+      "gids": []
+    },
+    "correlation-budget": {
+      "claim": "collected:cheng-milne-hall-wiseman-2016-four-qubit-correlation-monogamy:2:s1",
+      "compared_public_gid": "D5/S3/QuantumStates/FourQubitCorrelationMonogamy.result",
+      "comparison_commit": "8a24ea4e79de962725aab9d9b49cc605fcc211d8",
+      "comparison_verdict": "special case",
+      "formalization_request": {
+        "label": "Public sharp density-state Pauli correlation bound",
+        "url": "https://github.com/the-omega-institute/trureturing-requests/issues/575"
+      },
+      "gids": []
+    },
+    "local-noise": {
+      "claim": "collected:cheng-milne-hall-wiseman-2016-four-qubit-correlation-monogamy:2:s6",
+      "compared_public_gid": null,
+      "comparison_commit": "8a24ea4e79de962725aab9d9b49cc605fcc211d8",
+      "comparison_verdict": "none",
+      "formalization_request": {
+        "label": "Local channel monotonicity of normalized steering volume",
+        "url": "https://github.com/the-omega-institute/trureturing-requests/issues/579"
+      },
+      "gids": []
+    },
+    "many-receivers": {
+      "claim": "collected:cheng-milne-hall-wiseman-2016-four-qubit-correlation-monogamy:2:s5",
+      "compared_public_gid": "D5/S3/QuantumStates/FourQubitCorrelationMonogamy.result",
+      "comparison_commit": "8a24ea4e79de962725aab9d9b49cc605fcc211d8",
+      "comparison_verdict": "special case",
+      "formalization_request": {
+        "label": "Correlation and steering budgets for many qubit receivers",
+        "url": "https://github.com/the-omega-institute/trureturing-requests/issues/578"
+      },
+      "gids": []
+    },
+    "steering-volume": {
+      "claim": "collected:cheng-milne-hall-wiseman-2016-four-qubit-correlation-monogamy:2:s3",
+      "compared_public_gid": null,
+      "comparison_commit": "8a24ea4e79de962725aab9d9b49cc605fcc211d8",
+      "comparison_verdict": "none",
+      "formalization_request": {
+        "label": "Mixed four-qubit steering-volume monogamy",
+        "url": "https://github.com/the-omega-institute/trureturing-requests/issues/576"
+      },
+      "gids": []
+    }
+  },
+  "stage": "complete",
+  "titles": {
+    "en": "Mixed-state extensions and a proof of the Cheng–Milne–Hall–Wiseman (2016) conjecture in Sec. III C, Eq. (36)",
+    "zh": "Mixed-state extensions and a proof of the Cheng–Milne–Hall–Wiseman (2016) conjecture in Sec. III C, Eq. (36)"
+  },
+  "version": 2,
+  "work": "cheng-milne-hall-wiseman-2016-four-qubit-correlation-monogamy"
+}

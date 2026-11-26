@@ -1,0 +1,40 @@
+{
+  "results": {
+    "complementarity": {
+      "compared_public_gid": null,
+      "comparison_commit": "8a24ea4e79de962725aab9d9b49cc605fcc211d8",
+      "comparison_verdict": "none",
+      "scope": "No exact public theorem found. The frozen private anticommuting_family_bound has the finite family of Hermitian involutions, distinct-pair anticommutation, arbitrary density state and sum-of-squares conclusion. Reused as private evidence; no duplicate proof request or public verification badge."
+    },
+    "complementary-correlation": {
+      "compared_public_gid": "D5/S3/QuantumStates/FourQubitCorrelationMonogamy.result",
+      "comparison_commit": "8a24ea4e79de962725aab9d9b49cc605fcc211d8",
+      "comparison_verdict": "variant",
+      "scope": "The public pure-vector incident bound is an input, not the complementary triple statement: conversion needs the purity identity, all omitted sites, and the normalized generalized GHZ equality family."
+    },
+    "correlation-budget": {
+      "compared_public_gid": "D5/S3/QuantumStates/FourQubitCorrelationMonogamy.result",
+      "comparison_commit": "8a24ea4e79de962725aab9d9b49cc605fcc211d8",
+      "comparison_verdict": "special case",
+      "scope": "The public theorem quantifies only over normalized pure vectors and does not state attainment. The private density_bound covers the numerical inequality for arbitrary density states, not either exact equality example; the request is to reuse it in the sharp public statement."
+    },
+    "local-noise": {
+      "compared_public_gid": null,
+      "comparison_commit": "8a24ea4e79de962725aab9d9b49cc605fcc211d8",
+      "comparison_verdict": "none",
+      "scope": "No matching declaration among inspected steering and quantum-state modules; different steering-power monotonicities or refutations do not compare the conditional ellipsoid volume under independent local trace-preserving channels. The mathematical result is prior work of Cheng et al."
+    },
+    "many-receivers": {
+      "compared_public_gid": "D5/S3/QuantumStates/FourQubitCorrelationMonogamy.result",
+      "comparison_commit": "8a24ea4e79de962725aab9d9b49cc605fcc211d8",
+      "comparison_verdict": "special case",
+      "scope": "The public theorem is the pure m=3 special case of the correlation inequality alone. It does not quantify over all m>=3 and mixed states, show sharpness, or state either steering-volume inequality."
+    },
+    "steering-volume": {
+      "compared_public_gid": null,
+      "comparison_commit": "8a24ea4e79de962725aab9d9b49cc605fcc211d8",
+      "comparison_verdict": "none",
+      "scope": "The inspected CHSH, fully entangled fraction, and F3 ellipsoid results concern different observables. No inspected declaration states the three-volume bound with arbitrary mixed states, pure-A and singular cases, and Bell-pair attainment."
+    }
+  }
+}

@@ -29,3 +29,41 @@ Haobo Ma, Wenlin Zhang (2026). Mixed-state extensions and a proof of the Cheng�
 ## Contributions
 
 Original authors are listed above. Formalization contributors and attribution are retained in `formalization/nodes.json`; repository pull requests do not confer verification or credit. Submit formalization attempts through the Mathesis attempt path described in [CONTRIBUTING.md](CONTRIBUTING.md).
+
+<!-- Mathesis generated repository guide; refresh with paper.py front. -->
+
+## Reading and materials
+
+[Paper site](https://papers.trureturing.org/cheng-milne-hall-wiseman-2016-four-qubit-correlation-monogamy/) · [Frozen PDF](paper.pdf) · [Citation](CITATION.cff)
+
+[中文阅读](https://papers.trureturing.org/cheng-milne-hall-wiseman-2016-four-qubit-correlation-monogamy/cheng-milne-hall-wiseman-2016-four-qubit-correlation-monogamy/zh/) · [Read in English](https://papers.trureturing.org/cheng-milne-hall-wiseman-2016-four-qubit-correlation-monogamy/cheng-milne-hall-wiseman-2016-four-qubit-correlation-monogamy/en/)
+
+[Slides](https://papers.trureturing.org/cheng-milne-hall-wiseman-2016-four-qubit-correlation-monogamy/cheng-milne-hall-wiseman-2016-four-qubit-correlation-monogamy/slides/) ([sources](books/cheng-milne-hall-wiseman-2016-four-qubit-correlation-monogamy/slides/)) · [Videos](https://papers.trureturing.org/cheng-milne-hall-wiseman-2016-four-qubit-correlation-monogamy/cheng-milne-hall-wiseman-2016-four-qubit-correlation-monogamy/films/) ([sources](books/cheng-milne-hall-wiseman-2016-four-qubit-correlation-monogamy/films/))
+
+These are publication routes; available built materials are inventoried in [mathesis-materials.json](https://papers.trureturing.org/cheng-milne-hall-wiseman-2016-four-qubit-correlation-monogamy/mathesis-materials.json).
+
+## Book and formalization
+
+Catalog formalization status above is separate from the statement comparisons below. A nearby declaration does not verify the complete written result.
+
+| Book result | Comparison with formal base | Compared declaration |
+|---|---|---|
+| `complementarity` | none | — |
+| `complementary-correlation` | variant | `D5/S3/QuantumStates/FourQubitCorrelationMonogamy.result` |
+| `correlation-budget` | special case | `D5/S3/QuantumStates/FourQubitCorrelationMonogamy.result` |
+| `local-noise` | none | — |
+| `many-receivers` | special case | `D5/S3/QuantumStates/FourQubitCorrelationMonogamy.result` |
+| `steering-volume` | none | — |
+
+Book stage: **complete**; 0 pending claims. [Statement comparisons](.mathesis/review.json).
+
+## Repository map
+
+| Zone | Location |
+|---|---|
+| Paper record | `paper.json`, `CITATION.cff`, `paper.pdf`, `manuscript/`, `formalization/nodes.json`, `LICENSES/`, `.mathesis/` |
+| Content | `books/cheng-milne-hall-wiseman-2016-four-qubit-correlation-monogamy/`: Chinese/English text, figures, visualizations, videos, slides, assets |
+| Machinery | Upstream and layer managed paths; update with `tbook template update` |
+| Repository front | This README, changelog, contribution guide, licence, project/site/pin configuration, `template.d/` |
+
+See [the enforced layout](docs/layer-mathesis/LAYOUT.md). Preparation run records and built outputs stay outside the committed tree.

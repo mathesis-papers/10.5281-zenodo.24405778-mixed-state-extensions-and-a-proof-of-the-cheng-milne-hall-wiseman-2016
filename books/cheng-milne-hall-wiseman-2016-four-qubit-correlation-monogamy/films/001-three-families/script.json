@@ -1,0 +1,27 @@
+{
+  "voice": "af_heart",
+  "speed": 0.94,
+  "say": {},
+  "music": {"bpm": 80, "progression": "a-minor"},
+  "scenes": [
+    {"id": "tables", "name": "THREE PARTNERS", "lead": 0.6, "tail": 0.8, "lines": [
+      ["Four stations share a quantum state. Each station can choose one of three settings, and gets a plus or a minus.", "四个测量站共享一个量子态。每站可选三种设置之一，读出正号或负号。"],
+      ["Take a pair and average the products of its answers. Nine setting pairs give nine numbers for each of the three partners of A.", "对一对站的答案乘积取平均。A 有三个伙伴，每个伙伴的九种设置组合给出九个数。"],
+      ["Square and add all twenty-seven numbers. The surprise is that the total cannot exceed three, even for a mixed state.", "把这二十七个数平方相加。令人意外的是，即使状态是混态，总和也不超过三。"]
+    ]},
+    {"id": "rotate", "name": "ROTATE THE CENTER AXIS", "lead": 0.5, "tail": 0.8, "lines": [
+      ["Sort the products into three rows. Each cell fixes the axis at A and includes all three axes at the receiver.", "把乘积分成三行。每格固定 A 处的轴，接收站则用全部三轴。"],
+      ["In one cell, exchanging two different operators reverses the sign at the receiver. Across cells in the same row, the axes instead differ at A.", "在同一格中，交换两个不同算符，接收站给出负号。同一行不同格则是 A 处的轴不同。"],
+      ["Every pair in a row therefore has one minus sign when exchanged. Each product appears in exactly one row.", "所以同行任意两个不同乘积交换时恰好多一个负号。每个乘积恰好出现于一行。"]
+    ]},
+    {"id": "cancel", "name": "CANCEL AND ADD", "lead": 0.5, "tail": 0.8, "lines": [
+      ["Now weight each operator by its own average and square their sum. The cross terms cancel in pairs. Only the diagonal is left.", "现在用各算符自己的期望值作权重，把加权和平方。交叉项成对抵消，只留下对角项。"],
+      ["If the row score is s, the variance becomes s minus s squared. Variance cannot be negative, so s is at most one.", "若这一行的分数为 s，方差就是 s 减去 s 的平方。方差非负，所以 s 至多为一。"],
+      ["Three rows give three. The all-zero product state reaches the bound, with one perfect z correlation for each partner.", "三行合计至多为三。全零乘积态达到这个界：每个伙伴都有一个完全的 z 关联。"]
+    ]},
+    {"id": "volume", "name": "FROM TABLES TO VOLUME", "lead": 0.5, "tail": 1.4, "lines": [
+      ["A correlation table also shapes a region of possible conditional states. After a filter at A, that region has three scale factors.", "关联表还决定条件状态区域的形状。对 A 做滤波后，这个区域有三个伸缩率。"],
+      ["The arithmetic and geometric means link their product to the sum of their squares, giving a shared budget for the relative volumes raised to the power two thirds.", "算术与几何平均把伸缩率的乘积与平方和联系起来，得到相对体积的三分之二次幂的共享预算。"]
+    ]}
+  ]
+}

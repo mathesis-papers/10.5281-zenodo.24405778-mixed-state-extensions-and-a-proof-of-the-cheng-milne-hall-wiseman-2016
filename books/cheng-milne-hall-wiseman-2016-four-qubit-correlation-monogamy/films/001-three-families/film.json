@@ -1,0 +1,25 @@
+{
+  "id": "001-three-families",
+  "title": "Twenty-seven terms, three families",
+  "title_zh": "二十七项，三组",
+  "subject": "https://github.com/the-omega-institute/trureturing",
+  "publication_basis": "pinned",
+  "released": "2026-11-23",
+  "duration": "1:38",
+  "resolution": "1280x720@30",
+  "style": "trureturing cyberpunk · deterministic canvas",
+  "narration": {
+    "language": "en",
+    "engine": "Kokoro-82M v1.0 (onnx)",
+    "voice": "af_heart"
+  },
+  "subtitles": [
+    "zh",
+    "en"
+  ],
+  "lean": [],
+  "outputs": {
+    "narrated_720p": "cheng-milne-hall-wiseman-2016-four-qubit-correlation-monogamy_001_720p_narrated.mp4",
+    "cover": "cheng-milne-hall-wiseman-2016-four-qubit-correlation-monogamy_001_cover.jpg"
+  }
+}
