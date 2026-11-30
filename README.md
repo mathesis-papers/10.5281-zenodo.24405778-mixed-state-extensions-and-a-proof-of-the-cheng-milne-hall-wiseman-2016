@@ -38,6 +38,8 @@ Original authors are listed above. Formalization contributors and attribution ar
 
 [中文阅读](https://papers.trureturing.org/cheng-milne-hall-wiseman-2016-four-qubit-correlation-monogamy/cheng-milne-hall-wiseman-2016-four-qubit-correlation-monogamy/zh/) · [Read in English](https://papers.trureturing.org/cheng-milne-hall-wiseman-2016-four-qubit-correlation-monogamy/cheng-milne-hall-wiseman-2016-four-qubit-correlation-monogamy/en/)
 
+[Proof contributions · 证明贡献](docs/layer-mathesis/CONTRIBUTE.md) · [Mathesis task pool · 总任务榜](https://mathesis-omega-research.apps.chrono-ai.fun/formalizations?view=list)
+
 [Slides](https://papers.trureturing.org/cheng-milne-hall-wiseman-2016-four-qubit-correlation-monogamy/cheng-milne-hall-wiseman-2016-four-qubit-correlation-monogamy/slides/) ([sources](books/cheng-milne-hall-wiseman-2016-four-qubit-correlation-monogamy/slides/)) · [Videos](https://papers.trureturing.org/cheng-milne-hall-wiseman-2016-four-qubit-correlation-monogamy/cheng-milne-hall-wiseman-2016-four-qubit-correlation-monogamy/films/) ([sources](books/cheng-milne-hall-wiseman-2016-four-qubit-correlation-monogamy/films/))
 
 These are publication routes; available built materials are inventoried in [mathesis-materials.json](https://papers.trureturing.org/cheng-milne-hall-wiseman-2016-four-qubit-correlation-monogamy/mathesis-materials.json).
