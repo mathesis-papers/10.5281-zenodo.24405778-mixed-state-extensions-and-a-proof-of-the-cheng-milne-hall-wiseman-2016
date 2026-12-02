@@ -36,15 +36,15 @@ Mathesis aggregates paper targets and existing shared requests in one task pool 
 
 ## Reading and materials
 
-[Paper site](https://papers.trureturing.org/cheng-milne-hall-wiseman-2016-four-qubit-correlation-monogamy/) · [Frozen PDF](paper.pdf) · [Citation](CITATION.cff)
+[Paper site](https://papers.trureturing.org/10.5281-zenodo.24405778-mixed-state-extensions-and-a-proof-of-the-cheng-milne-hall-wiseman-2016/) · [Frozen PDF](paper.pdf) · [Citation](CITATION.cff)
 
-[中文阅读](https://papers.trureturing.org/cheng-milne-hall-wiseman-2016-four-qubit-correlation-monogamy/cheng-milne-hall-wiseman-2016-four-qubit-correlation-monogamy/zh/) · [Read in English](https://papers.trureturing.org/cheng-milne-hall-wiseman-2016-four-qubit-correlation-monogamy/cheng-milne-hall-wiseman-2016-four-qubit-correlation-monogamy/en/)
+[中文阅读](https://papers.trureturing.org/10.5281-zenodo.24405778-mixed-state-extensions-and-a-proof-of-the-cheng-milne-hall-wiseman-2016/cheng-milne-hall-wiseman-2016-four-qubit-correlation-monogamy/zh/) · [Read in English](https://papers.trureturing.org/10.5281-zenodo.24405778-mixed-state-extensions-and-a-proof-of-the-cheng-milne-hall-wiseman-2016/cheng-milne-hall-wiseman-2016-four-qubit-correlation-monogamy/en/)
 
 [Proof contributions · 证明贡献](docs/layer-mathesis/CONTRIBUTE.md) · [Mathesis task pool · 总任务榜](https://mathesis-omega-research.apps.chrono-ai.fun/formalizations?view=list)
 
-[Slides](https://papers.trureturing.org/cheng-milne-hall-wiseman-2016-four-qubit-correlation-monogamy/cheng-milne-hall-wiseman-2016-four-qubit-correlation-monogamy/slides/) ([sources](books/cheng-milne-hall-wiseman-2016-four-qubit-correlation-monogamy/slides/)) · [Videos](https://papers.trureturing.org/cheng-milne-hall-wiseman-2016-four-qubit-correlation-monogamy/cheng-milne-hall-wiseman-2016-four-qubit-correlation-monogamy/films/) ([sources](books/cheng-milne-hall-wiseman-2016-four-qubit-correlation-monogamy/films/))
+[Slides](https://papers.trureturing.org/10.5281-zenodo.24405778-mixed-state-extensions-and-a-proof-of-the-cheng-milne-hall-wiseman-2016/cheng-milne-hall-wiseman-2016-four-qubit-correlation-monogamy/slides/) ([sources](books/cheng-milne-hall-wiseman-2016-four-qubit-correlation-monogamy/slides/)) · [Videos](https://papers.trureturing.org/10.5281-zenodo.24405778-mixed-state-extensions-and-a-proof-of-the-cheng-milne-hall-wiseman-2016/cheng-milne-hall-wiseman-2016-four-qubit-correlation-monogamy/films/) ([sources](books/cheng-milne-hall-wiseman-2016-four-qubit-correlation-monogamy/films/))
 
-These are publication routes; available built materials are inventoried in [mathesis-materials.json](https://papers.trureturing.org/cheng-milne-hall-wiseman-2016-four-qubit-correlation-monogamy/mathesis-materials.json).
+These are publication routes; available built materials are inventoried in [mathesis-materials.json](https://papers.trureturing.org/10.5281-zenodo.24405778-mixed-state-extensions-and-a-proof-of-the-cheng-milne-hall-wiseman-2016/mathesis-materials.json).
 
 ## Book and formalization
 
